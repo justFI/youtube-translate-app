@@ -1,5 +1,7 @@
 # YouTube 实时翻译（macOS 原生应用）
 
+简体中文 | [English](README.en.md)
+
 一个无需 API 密钥、开箱即用的 macOS 实时双语字幕与记录工具，专为观看英文 YouTube 视频设计。
 
 ## 核心特点
