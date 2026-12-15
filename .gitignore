@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# SwiftPM & Xcode build outputs
+.build/
+.swiftpm/
+dist/
+*.xcodeproj/xcuserdata/
+
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
